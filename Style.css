@@ -1,0 +1,499 @@
+/* Configurações básicas e variáveis */
+:root {
+    --color-primary: #1e8449; /* Verde Principal */
+    --color-primary-light: #e6f7ee; /* Verde Fundo Cards */
+    --color-secondary: #fff;
+    --color-dark: #2c3e50; /* Cinza Escuro do Rodapé e Texto Principal */
+    --color-light-gray: #f9f9f9; /* Fundo da seção Hero */
+    --color-text-light: #555;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a { text-decoration: none; }
+
+section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+h2 { font-size: 2em; margin-bottom: 10px; font-weight: 700; }
+.subtitle { margin-bottom: 40px; color: var(--color-text-light); }
+.section-title { font-size: 2.2em; }
+
+/* --- Botões Comuns --- */
+.btn-cta-nav {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-doar {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 2px solid var(--color-primary);
+    transition: opacity 0.3s;
+}
+
+.btn-adquirir {
+    background: transparent;
+    color: var(--color-primary);
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 2px solid var(--color-primary);
+    transition: background-color 0.3s;
+}
+
+.btn-doar:hover { background: #155d31; }
+.btn-adquirir:hover { background: var(--color-primary-light); }
+
+/* --- 1. Cabeçalho e Navegação --- */
+.header {
+    background: var(--color-secondary);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a:not(.btn-cta-nav) {
+    color: var(--color-dark);
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.nav-links a:not(.btn-cta-nav):hover {
+    color: var(--color-primary);
+}
+
+/* --- 2. Seção Hero --- */
+.hero {
+    background-color: var(--color-light-gray);
+    padding: 100px 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3em;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.1em;
+    color: var(--color-text-light);
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image-wrapper img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- 3. Estatísticas --- */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.stat-number {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1;
+}
+
+.stat-label {
+    color: var(--color-text-light);
+    font-weight: 500;
+}
+
+/* --- 4. Como Funciona --- */
+.how-it-works {
+    background-color: var(--color-secondary);
+}
+
+.flow-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.flow-card {
+    background: var(--color-primary-light);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    flex: 1;
+    max-width: 450px;
+}
+
+.flow-title-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.flow-title-icon i {
+    color: var(--color-primary);
+    font-size: 1.5em;
+}
+
+.flow-card h3 {
+    color: var(--color-dark);
+    font-weight: 600;
+    margin: 0;
+}
+
+.flow-description {
+    font-size: 0.9em;
+    color: var(--color-text-light);
+    margin-bottom: 20px;
+}
+
+.flow-list {
+    list-style: none;
+}
+
+.flow-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: var(--color-dark);
+    font-weight: 500;
+}
+
+.flow-list li i {
+    color: var(--color-primary);
+    margin-right: 10px;
+}
+
+/* --- 5. Produtos Disponíveis --- */
+.products {
+    background-color: #f4f4f4;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.product-card {
+    background: var(--color-secondary);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+
+.product-image-box {
+    width: 100%;
+    height: 200px; 
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 2px solid var(--color-primary); /* Borda verde na imagem */
+}
+
+.product-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-title {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+.product-desc {
+    color: var(--color-text-light);
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.btn-product {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    width: 90%;
+    text-align: center;
+}
+
+/* --- 6. Depoimentos --- */
+.testimonials {
+    background-color: var(--color-secondary);
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.testimonial-card {
+    padding: 25px;
+    border-radius: 10px;
+    width: 33%;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 2px solid; /* A cor da borda será definida pelas classes específicas */
+}
+
+.donor-review {
+    border-color: var(--color-primary); /* Borda verde */
+}
+
+.buyer-review {
+    border-color: var(--color-primary); /* Borda verde */
+}
+
+.neutral-review {
+    border-color: #3498db; /* Borda azul para diferenciar */
+}
+
+.rating {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.review-text {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: var(--color-dark);
+}
+
+.reviewer-info {
+    font-size: 0.9em;
+    color: var(--color-text-light);
+    line-height: 1.2;
+}
+
+/* --- 7. CTA Final --- */
+.cta-final {
+    background-color: #f4f4f4; /* Fundo cinza claro */
+    padding: 60px 0;
+}
+
+.cta-final h2 {
+    color: var(--color-dark);
+    margin-bottom: 15px;
+}
+
+.cta-final p {
+    margin-bottom: 40px;
+    color: var(--color-text-light);
+}
+
+.cta-final .cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Ajuste dos botões CTA para o design */
+.cta-final .btn-doar { 
+    background: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.cta-final .btn-adquirir {
+    background: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    padding: 13px 25px; /* Ajuste para ter a mesma altura do botão verde */
+}
+
+/* --- 8. Rodapé --- */
+.footer {
+    background: var(--color-dark);
+    color: #bbb;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+    border-bottom: 1px solid #444;
+}
+
+.footer-column {
+    text-align: left;
+    max-width: 45%;
+}
+
+.footer-social {
+    text-align: right;
+}
+
+.footer-title {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+.footer-subtitle {
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-left: 10px;
+    color: var(--color-secondary);
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.social-icons .facebook { background: #3b5998; }
+.social-icons .instagram { background: #E1306C; }
+.social-icons .whatsapp { background: #25D366; }
+
+.footer-bottom {
+    padding: 15px 0;
+    text-align: center;
+    font-size: 0.85em;
+    color: #777;
+}
+
+/* --- Responsividade (Media Queries) --- */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text {
+        order: 2;
+    }
+    .hero-image-wrapper {
+        order: 1;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .stats, .flow-container, .product-grid, .testimonial-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .stat-item, .flow-card, .product-card, .testimonial-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-column {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .footer-social {
+        text-align: center;
+    }
+
+    .social-icons {
+        margin-top: 15px;
+    }
+}
